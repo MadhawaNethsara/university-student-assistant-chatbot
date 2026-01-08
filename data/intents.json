@@ -1,0 +1,45 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["Hi", "Hello", "Hey"],
+      "responses": ["Hello! How can I help you today?"]
+    },
+    {
+      "tag": "medical_submission",
+      "patterns": [
+        "How to submit medical",
+        "Medical application process",
+        "Submit exam medical"
+      ],
+      "responses": [
+        "You can submit your medical application through the student portal within 7 days of the exam."
+      ]
+    },
+    {
+      "tag": "request_status",
+      "patterns": [
+        "How to check request status",
+        "Track my request"
+      ],
+      "responses": [
+        "You can track your request status by logging into the student portal."
+      ]
+    },
+    {
+      "tag": "deadline",
+      "patterns": [
+        "What is the medical deadline",
+        "Medical submission deadline"
+      ],
+      "responses": [
+        "Medical applications must be submitted within 7 days from the exam date."
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["Bye", "Goodbye"],
+      "responses": ["Goodbye! Feel free to ask anytime."]
+    }
+  ]
+}
